@@ -1,6 +1,6 @@
 {
   "name": "@torso/core",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Building blocks for accessible React and React Native UI: accessibility descriptors with DOM and React Native adapters, focus, roving focus, announcements, keyboard shortcuts and small hooks",
   "homepage": "https://github.com/torso-dev/core#readme",
   "bugs": {
