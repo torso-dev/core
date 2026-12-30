@@ -1,0 +1,7 @@
+{
+  "extends": "@torso/tsconfig/react.json",
+  "compilerOptions": {
+    "types": []
+  },
+  "include": [".", "../src"]
+}

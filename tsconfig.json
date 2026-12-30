@@ -1,0 +1,11 @@
+{
+  "extends": "@torso/tsconfig/library.json",
+  "compilerOptions": {
+    // No DOM types in `src`: the model and the hook run on React Native too. The tests have
+    // their own config (`test/tsconfig.json`) with the DOM.
+    "lib": ["ES2024"],
+    "jsx": "react-jsx",
+    "types": []
+  },
+  "include": ["src", "tsdown.config.ts", "vitest.config.ts"]
+}
